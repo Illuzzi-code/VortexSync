@@ -4,6 +4,8 @@
 
 Sin Electron, sin navegador incrustado, sin runtime web: la interfaz se dibuja de forma nativa con [`egui`/`eframe`](https://github.com/emilk/egui) sobre OpenGL (`glow`), y la reproducción se delega en `mpv` (motor de audio y reloj maestro) y `ffmpeg` (video y postprocesado de audio), invocados siempre como procesos separados a través de `Command::new`, nunca mediante un shell.
 
+> **Descarga directa (Windows x64):** [`VortexSync.exe` en la última release](https://github.com/Illuzzi-code/VortexSync/releases/latest).
+
 ---
 
 ## Características
